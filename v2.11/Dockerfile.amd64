@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/golang:1.27-amd64@sha256:444b17c772e3d8b5122666c3e61f228fe8e91aa18b8ddd3fce30554e7e9952f2 AS build
+FROM ghcr.io/dockhippie/golang:1.27-amd64@sha256:47e0409bf6f148080a134d2e1b36390dbf8f41bd95563eff398748c82d3de7b1 AS build
 
 # renovate: datasource=github-releases depName=caddyserver/caddy
 ENV CADDY_VERSION=2.11.9
