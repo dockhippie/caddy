@@ -17,7 +17,7 @@ RUN curl -sSLo - https://github.com/caddyserver/xcaddy/releases/download/v${XCAD
     --with github.com/ggicci/caddy-jwt@${JWT_VERSION} \
     --with magnax.ca/caddy/gopkg@${GOPKG_VERSION}
 
-FROM ghcr.io/dockhippie/alpine:latest-arm64@sha256:aecc21d8c146a2a099ee26a9eb0c06146582f0b3adbb292058d36e1d1489223b
+FROM ghcr.io/dockhippie/alpine:latest-arm64@sha256:d33921bcfa6cfc1ccae321d00cc725dc6bbdda8950321f506e76809ad0f9fad5
 
 EXPOSE 8080
 
